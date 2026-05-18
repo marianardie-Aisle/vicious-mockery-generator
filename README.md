@@ -1,5 +1,7 @@
 # Vicious Mockery Generator (D&D 5e)
 
+Standalone project with its own repository — unrelated to any other apps you may have.
+
 A small web app that rolls **Vicious Mockery**–style insults for tabletop play. Includes 36 bard-approved burns and a simple Express API.
 
 > **Security warning:** This repository is **intentionally vulnerable** for testing SAST/DAST and secret-scanning tools. **Do not deploy to production or expose on the public internet.**
