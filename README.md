@@ -2,13 +2,13 @@
 
 Standalone project with its own repository — unrelated to any other apps you may have.
 
-A small web app that rolls **Vicious Mockery**–style insults for tabletop play. Includes 36 bard-approved burns and a simple Express API.
+A small web app that rolls **Vicious Mockery**–style insults for tabletop play. Includes 65 bard-approved burns and a simple Express API.
 
 > **Security warning:** This repository is **intentionally vulnerable** for testing SAST/DAST and secret-scanning tools. **Do not deploy to production or expose on the public internet.**
 
 ## Features
 
-- Random insult from a pool of 36+ lines
+- Random insult from a pool of 65 lines
 - Search the insult archive
 - Optional “custom mockery” with a target name
 - REST API under `/api/*`

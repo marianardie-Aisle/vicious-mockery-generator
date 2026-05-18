@@ -39,6 +39,10 @@ function rollInsult() {
   return insults[index];
 }
 
+app.get("/api/count", (req, res) => {
+  res.json({ count: insults.length });
+});
+
 // Random insult
 app.get("/api/insult", (req, res) => {
   res.json({

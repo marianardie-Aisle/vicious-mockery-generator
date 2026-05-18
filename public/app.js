@@ -1,5 +1,11 @@
 const display = document.getElementById("display");
 const rollBtn = document.getElementById("roll-btn");
+
+fetch("/api/count")
+  .then((r) => r.json())
+  .then((d) => {
+    rollBtn.textContent = `Roll Insult (1d${d.count})`;
+  });
 const customForm = document.getElementById("custom-form");
 const customResult = document.getElementById("custom-result");
 const searchForm = document.getElementById("search-form");
