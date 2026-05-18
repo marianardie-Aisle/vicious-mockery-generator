@@ -1,0 +1,16 @@
+{
+  "name": "vicious-mockery-generator",
+  "version": "1.0.0",
+  "description": "D&D 5e Vicious Mockery insult generator — intentionally vulnerable for security scanner testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["dnd", "5e", "vicious-mockery", "security-testing"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  }
+}

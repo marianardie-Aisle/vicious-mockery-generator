@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vicious Mockery Generator — D&D 5e</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Vicious Mockery</h1>
+      <p class="subtitle">D&D 5e psychic damage, verbal only — insult edition</p>
+    </header>
+
+    <section class="card" id="display">
+      <p class="flavor">Click the die to channel bardic cruelty.</p>
+    </section>
+
+    <div class="actions">
+      <button type="button" id="roll-btn" class="btn primary">Roll Insult (1d36)</button>
+    </div>
+
+    <section class="card custom">
+      <h2>Custom Mockery</h2>
+      <form id="custom-form">
+        <label for="target">Target name (optional)</label>
+        <input type="text" id="target" name="target" placeholder="Goblin chief, rival bard..." />
+        <button type="submit" class="btn">Generate personalized insult</button>
+      </form>
+      <div id="custom-result"></div>
+    </section>
+
+    <section class="card search">
+      <h2>Search insult archive</h2>
+      <form id="search-form">
+        <input type="text" id="query" name="q" placeholder="hamster, warlock, gelatinous..." />
+        <button type="submit" class="btn">Search</button>
+      </form>
+      <ul id="search-results"></ul>
+    </section>
+
+    <footer>
+      <p><strong>Warning:</strong> This repository contains intentional vulnerabilities for security scanner testing only. Do not deploy publicly.</p>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

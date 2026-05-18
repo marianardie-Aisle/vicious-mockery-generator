@@ -1,0 +1,150 @@
+:root {
+  --bg: #1a0f24;
+  --card: #2d1b3d;
+  --accent: #c77dff;
+  --accent-dim: #9d4edd;
+  --text: #f8f0ff;
+  --muted: #b8a9c9;
+  --damage: #ff6b9d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  background: radial-gradient(ellipse at top, #3d2463 0%, var(--bg) 55%);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2.25rem;
+  margin: 0;
+  color: var(--accent);
+  text-shadow: 0 0 24px rgba(199, 125, 255, 0.4);
+}
+
+.subtitle {
+  color: var(--muted);
+  font-style: italic;
+  margin: 0.5rem 0 0;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(199, 125, 255, 0.25);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+#display .insult {
+  font-size: 1.35rem;
+  margin: 0;
+}
+
+#display .meta {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--damage);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.flavor {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.actions {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: 2px solid var(--accent-dim);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background: rgba(157, 78, 221, 0.25);
+}
+
+.btn.primary {
+  background: var(--accent-dim);
+  border-color: var(--accent);
+  font-weight: bold;
+}
+
+.btn.primary:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  margin: 0.5rem 0 1rem;
+  border-radius: 6px;
+  border: 1px solid rgba(199, 125, 255, 0.35);
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+h2 {
+  font-size: 1.1rem;
+  margin: 0 0 0.75rem;
+  color: var(--accent);
+}
+
+#search-results {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+#search-results li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 2rem;
+}
+
+footer strong {
+  color: var(--damage);
+}
