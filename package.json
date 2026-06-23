@@ -11,6 +11,7 @@
   "license": "MIT",
   "dependencies": {
     "express": "^4.21.2",
-    "sqlite3": "^5.1.7"
+    "sqlite3": "^5.1.7",
+    "ipaddr.js": "^2.0.0"
   }
 }
