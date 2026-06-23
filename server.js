@@ -100,11 +100,30 @@ app.get("/api/ping", (req, res) => {
 // VULN-6: eval() on user-controlled input
 app.post("/api/transform", (req, res) => {
   const expr = req.body.expression || "rollInsult()";
+
+  // Only allow a predefined set of safe functions (no user-supplied code execution)
+  const allowedFunctions = Object.create(null);
+  allowedFunctions.rollInsult = rollInsult;
+
+  // Accept simple function calls like "fn()" or just "fn" (no args)
+  const match = /^([a-zA-Z_][a-zA-Z0-9_]*)\(\)?$/.exec(expr);
+  if (!match) {
+    return res.status(400).json({ error: "Invalid expression. Only simple function calls without arguments are allowed." });
+  }
+
+  const fnName = match[1];
+  if (!Object.prototype.hasOwnProperty.call(allowedFunctions, fnName)) {
+    return res.status(403).json({ error: "Forbidden function" });
+  }
+
+  const fn = allowedFunctions[fnName];
+
   try {
-    const result = eval(expr);
+    const result = fn();
     res.json({ result });
   } catch (e) {
-    res.status(400).json({ error: e.message });
+    console.error("/api/transform failed", e);
+    res.status(500).json({ error: "Internal server error" });
   }
 });
 
